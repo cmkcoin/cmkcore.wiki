@@ -2,7 +2,7 @@ Welcome to the cmkcore wiki!
 
 Blockchain technology includes two basic features: blockchain 1.0 and blockchain 2.0. Just holding the information, why it seems like revolutionary?
 
-Story
+
 A and B play a game, they randomly withdraw a card from 1 to 10 and seal (none of them know what the card is). Whoever guesses the correct number on that card will win. While waiting for the result, the problem is that the envelope will be kept by someone else, if A keeps B afraid A fixes the card to benefit A, B keep A is also concerned about the same. Where does this card store go to ensure that the card is intact, unmodified? The usual way we do it is because C is something that both A and B all know and trust to keep them cards. And from here onwards, most of the cases C will not work unpaid, which will require the cost of both A and B, and most importantly A and B must believe in C. If C wants to decide who is going to win, by modifying the card. Of course A and B know this, but they have no other solution, just trying to find the C that they believe the most.
 
 Resolved the story
